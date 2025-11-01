@@ -1,0 +1,281 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skin Care</title>
+    <link rel="stylesheet" href="skin.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+<section class="start">
+    <figure>
+<img src="skincare image/logo.png" alt="logo" width="100px" height="100px">
+<figcaption>Aurora Skin Co</figcaption>
+</figure>
+<section class="sec">
+    
+  <div class="search-container">
+    <input type="text" id="searchInput" placeholder="Search product category">
+    <button class="search-btn" onclick="searchProduct()">
+      🔍
+    </button>
+  </div>
+
+  
+  <nav class="navbar">
+    <a href="home.html" onclick="setActive(this)"><h3>Home</h3></a>
+    <a href="shop.html" onclick="setActive(this)"><h3>Shop</h3></a>
+    <a href="categories.html" onclick="setActive(this)"><h3>Categories</h3></a>
+    <a href="blog.html" onclick="setActive(this)"><h3>Blogs</h3></a>
+    <a href="contact.html" onclick="setActive(this)"><h3>Contact us</h3></a>
+  </nav>
+</section>
+<section class="icon"> 
+    <img src="skincare image/fav.png" alt="fav" width="29px" height="29px">
+     <img src="skincare image/card.png" alt="card" width="29px" height="29px">
+      <img src="skincare image/note.png" alt="note" width="29px" height="29px">
+</section>
+</section>
+
+  
+  <section class="hero">
+    <div class="hero-content">
+      <div class="tagline">The Best Online Aurora skin Co</div>
+      <h1 class="hero-title">Explore Our <span>Modern</span><br>Skin Care Collection</h1>
+      <p class="hero-text">
+        A calming, full-width hero banner showcasing elegant skincare products against a soft background.
+        Natural elements like aloe leaves, green foliage, or marble surfaces highlight the brand’s organic ingredients.
+      </p>
+      <div class="buttons">
+      <a href="shop.html">  <button class="btn-primary">Shop now</button></a>
+        <a href="enquiry.html"><button class="btn-secondary">Enquiry Skin Care</button></a>
+      </div>
+
+      <div class="reviews">
+        <div class="review-avatars">
+          <img src="skincare image/Group 452.png" alt="review" width="200px">
+        </div>
+        <div class="rating-text">
+          ⭐ <span>4.9k Ratings+</span><br>Trusted by 50k customers
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="skincare image/Ready.png" alt="Skin care model" width="800px" height="500px">
+    </div>
+  </section>
+
+  <h2 class="h2" >Why Choose Us</h2>
+
+  <section class="sec0">
+    <figure>
+    <img src="skincare image/about1.png" alt="Why1" width="300px" height="300px">
+    <figcaption>Premium Natural Ingredients</figcaption>
+    </figure>
+
+     <figure>
+    <img src="skincare image/about2.png" alt="Why1" width="300px" height="300px">
+    <figcaption>Dermatologist Approved</figcaption>
+    </figure>
+
+     <figure>
+    <img src="skincare image/about3.png" alt="Why1" width="300px" height="300px">
+    <figcaption>Cruelty-Free & Eco-Friendly</figcaption>
+    </figure>
+
+     <figure>
+    <img src="skincare image/about4.png" alt="Why1" width="300px" height="300px">
+    <figcaption>Visible Results</figcaption>
+    </figure>
+  
+  </section>
+
+  <section class="grid">
+    <img src="skincare image/abt.png" alt="about img" width="500px" height="400px">
+    <div class="div">
+      <h2>About us</h2>
+      <h3>At <span>[Aurora Skin Co]</span> we believe that skincare is more than just
+         a routine — it's self-care. Our journey began with 
+         a simple mission: to create gentle effective and 
+        science-backed skincare that works in harmony with nature.</h3>
+        <br>
+        <h3>We are proudly cruelty-free, eco-conscious, and 
+          committed to transparency, so you know exactly what goes into every bottle. 
+          Because your skin deserves nothing but the best.</h3>
+    </div>
+  </section>
+
+  <h2 class="h2" >Feature Products</h2>
+
+
+  <section class="sec0">
+
+  <div class="product-card" onclick="navigateToDescription()">
+    <span class="discount">35% off</span>
+    <span class="favorite">♥</span>
+    <span class="pro-name"><h4>The Gentle<br>
+    Foaming</h4></span>
+    <div class="product-img"><img src="skincare image/ChatGPT 1.png" width="270px" height="270px"></div>
+    <div class="product-info">
+      <h3>The Gentle Foaming Cleanser</h3>
+      <div class="stars">★★★★★ <span class="reviews">(2000 Reviews)</span></div>
+      <div class="price">Rs:1000</div>
+      <div class="buttons">
+        <button class="buy-btn">Buy now</button>
+        <button class="add-btn"><span>+</span>Add</button>
+        <img src="skincare image/Group 30714.png" width="50px" height="25px">
+      </div>
+    </div>
+  </div>
+
+
+  
+  <div class="product-card" onclick="navigateToDescription()">
+    <span class="discount">35% off</span>
+    <span class="favorite">♥</span>
+    <span class="pro-name2"><h5>The Overnight repair cream</h5>
+      <p>Nourishing formula to restore<br>
+skin overnight</p></span>
+    <div class="product-img"><img src="skincare image/ChatGPT 2.png" width="270px" height="290px"></div>
+    <div class="product-info">
+      <h3>The Gentle Foaming Cleanser</h3>
+      <div class="stars">★★★★★ <span class="reviews">(2000 Reviews)</span></div>
+      <div class="price">Rs:1000</div>
+      <div class="buttons">
+        <button class="buy-btn">Buy now</button>
+        <button class="add-btn"><span>+</span>Add</button>
+        <img src="skincare image/Group 30714.png" width="50px" height="25px">
+      </div>
+    </div>
+  </div>
+
+
+
+  
+  <div class="product-card" onclick="navigateToDescription()">
+    <span class="discount">35% off</span>
+    <span class="favorite">♥</span>
+    <span class="pro-name4"><h6>The Overnight repair cream</h6>
+      <p>Nourishing formula to restore<br>
+skin overnight</p></span>
+    <div class="product-img"><img src="skincare image/ChatGPT 3.png" width="270px" height="270px"></div>
+    <div class="product-info">
+      <h3>The Gentle Foaming Cleanser</h3>
+      <div class="stars">★★★★★ <span class="reviews">(2000 Reviews)</span></div>
+      <div class="price">Rs:1000</div>
+      <div class="buttons">
+        <button class="buy-btn">Buy now</button>
+        <button class="add-btn"><span>+</span>Add</button>
+        <img src="skincare image/Group 30714.png" width="50px" height="25px">
+      </div>
+    </div>
+  </div>
+
+
+
+  
+  <div class="product-card" onclick="navigateToDescription()">
+    <span class="discount">35% off</span>
+    <span class="favorite">♥</span>
+    <span class="pro-name3"><h5>The Overnight repair cream</h5>
+      <p>Nourishing formula to restore<br>
+skin overnight</p></span>
+    <div class="product-img"><img src="skincare image/ChatGPT 4.png" width="270px" height="270px"></div>
+    <div class="product-info">
+      <h3>The Gentle Foaming Cleanser</h3>
+      <div class="stars">★★★★★ <span class="reviews">(2000 Reviews)</span></div>
+      <div class="price">Rs:1000</div>
+      <div class="buttons">
+        <button class="buy-btn">Buy now</button>
+        <button class="add-btn"><span>+</span>Add</button>
+        <img src="skincare image/Group 30714.png" width="50px" height="25px">
+      </div>
+    </div>
+  </div>
+</section>
+
+<h2 class="h2" >Special Offers & Promotions</h2>
+<p class="h2"> Limited Time Only - Glow More, Spend Less!</p>
+
+<section class="sp">
+<div>
+<h4>1. Buy 2 Get 1 Free</h4>
+<p> Stock up on your favorites — add 3 items to your cart and the lowest-priced item is on us!
+</p>
+<br>
+<h4>2. Seasonal Skincare Sale – Up to 30% Off</h4>
+<p> Hydrate, protect, and glow with discounts across our best-selling ranges.</p>
+
+<h4>3. Free Shipping Over ₹999 / $50</h4>
+<p> Enjoy free delivery on all orders above the minimum spend.</p>
+</div>
+<img src="skincare image/sp.png" width="300px" height="300px">
+</section>
+
+<h2 class="h2" >Frequently Asked Questions</h2>
+<section class="fa">
+<div>
+  <h4>1. Are your products suitable for all skin types ?</h4>
+  <br>
+  <p>Yes! Our formulas are dermatologist-tested and designed to be gentle yet effective for every skin type, 
+    <br>including sensitive skin.</p>
+    <br>
+    <h4>2. Do you test on animals ?</h4>
+    <br>
+    <p>Delivery times vary based on your location and the product availability. Most orders are delivered within 5–10<br>
+       business days. Custom-made items may take longer.</p>
+       <br>
+       <h4>3. Are your products vegan ?</h4>
+       <br>
+       <p>Yes, you can return eligible items within 7 days of delivery. Items must be unused and in original condition. <br>
+        Please check our Return Policy for details.</p>
+        </div>
+</section>
+
+
+
+<section class="end">
+  <figure>
+  <img src="skincare image/logo.png" alt="logo" width="100px" height="100px">
+  <figcaption>Aurora Skin Co</figcaption>
+  </figure>
+  <div>
+    <h3>About Us</h3>
+    <p>Who We Are</p>
+    <p>Our Mission</p>
+    <p>How It Works</p>
+    <p>Blog</p>
+  </div>
+  <div>
+    <h3>Quick Links</h3>
+    <p>Browse</p>
+    <p>Products</p>
+    <p>Services</p>
+    <p>FAQs</p>
+  </div>
+
+  <div>
+    <h3>Contact & Social</h3>
+    <p>123 saik Street, Chennai, TN</p>
+    <p>+91-7897980-888</p>
+    <p>Aur@aurora skin co.com</p>
+  </div>
+  <div>
+    <h3>Follow Us On:</h3>
+    <img src="skincare image/social media.png" alt="social media" width="200px"  height="50px">
+  </div>
+  <img style="border-radius: 20px;" src="skincare image/footer.png" alt="footer img" width="200px" height="200px">
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html> 
+
+
+
+
